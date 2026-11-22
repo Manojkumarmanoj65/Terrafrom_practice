@@ -18,6 +18,6 @@ resource "aws_s3_bucket" "demo" {
 
   tags = {
     ManagedBy = "Terraform"
-    Module    = "14"
+    Module    = "test"
   }
 }
